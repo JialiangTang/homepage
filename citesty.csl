@@ -1993,7 +1993,7 @@
               <text macro="event"/>
               <text macro="publisher"/>
             </group>
-            <text macro="access"/>
+            <!-- Paper URLs are provided by the publication action buttons. -->
             <text macro="publication-history"/>
           </group>
         </else>

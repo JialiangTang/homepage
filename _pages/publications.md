@@ -12,7 +12,7 @@ permalink: /publications/
 <div class="section-card" id="pubList">
 <h3>Preprints</h3>
 
-{% bibliography --query @unpublished %}
+{% bibliography --query @misc %}
 
 <h3>Refereed Journal Articles</h3>
 

@@ -18,6 +18,7 @@ permalink: /experiences/
 <div class="section-card">
 <h3>Volunteer Service</h3>
 <ul>
+<li>Beijing Marathon, volunteer, 2026</li>
 <li>Public Science Day of Chinese Academy of Sciences, volunteer, 2026</li>
 <li>The Great Wall Marathon of Huairou and the 58th Beijing Open Half Marathon Park Run, volunteer, 2024</li>
 <li>Beijing Winter Olympics, volunteer, 2022</li>
