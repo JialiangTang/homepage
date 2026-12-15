@@ -3,6 +3,8 @@ title: "Publications"
 layout: gridlay
 sitemap: false
 permalink: /publications/
+scholar:
+  bibliography_list_attributes: {}
 ---
 
 ## Publications
