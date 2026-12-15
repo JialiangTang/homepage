@@ -7,6 +7,10 @@
   border-bottom: 1px solid var(--border-color);
   position: relative;
 
+  &.pub-preprint .text-justify > span > i {
+    font-style: normal;
+  }
+
   &:last-child {
     border-bottom: none;
   }
