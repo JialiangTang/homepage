@@ -5,6 +5,7 @@ sitemap: false
 permalink: /publications/
 scholar:
   bibliography_list_attributes: {}
+  sort_by: year, month, eprint
 ---
 
 ## Publications
